@@ -234,4 +234,7 @@ app.get('/api/pelanggan', requireUser, requireAdmin, (req, res) => {
 app.use('/api', (req, res) => fail(res, 'Endpoint tidak ditemukan.', 404));
 app.use((err, req, res, next) => { console.error(err.message); if (err.status === 400)
     return fail(res, 'Format data tidak valid.'); fail(res, 'Terjadi kesalahan pada server.', 500); });
-app.listen(3000, '127.0.0.1', () => console.log('Backend Sinergi Garage: http://127.0.0.1:3000'));
+
+app.listen(process.env.PORT || 3000, '0.0.0.0', () => {
+    console.log('Sinergi Garage server is running');
+});
