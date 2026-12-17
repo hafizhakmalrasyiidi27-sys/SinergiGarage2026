@@ -50,7 +50,7 @@ export default function LandingPage({ onLogin, onBooking }) {
         <div className="eyebrow">03 / VISIT US</div>
         <h2>LET'S TALK.</h2>
         <p>
-  Surabaya, Jawa Timur<br />
+  Banyuwangi, Jawa Timur<br />
   Senin–Sabtu · 08.00–16.30 WIB<br />
   Jumat istirahat 11.00–13.00 WIB<br />
   Minggu tutup
